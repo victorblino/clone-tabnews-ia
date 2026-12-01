@@ -13,7 +13,6 @@ Clone do tabnews.com.br feito para estudo (curso.dev). Versões e comandos estã
 
 - O projeto usa JavaScript (`.js`), não TypeScript.
 - Next.js com App Router: rotas, layouts e páginas ficam em `app/`.
-- Na dúvida sobre Next.js, consulte `node_modules/next/dist/docs/` (docs da versão instalada), não a sua memória.
 - Prefira Server Components. Use `"use client"` só onde houver interatividade, o mais fundo possível na árvore.
 - Regras de negócio ficam fora dos componentes de UI, em módulos que dá para testar sem renderizar nada.
 
@@ -33,3 +32,13 @@ Clone do tabnews.com.br feito para estudo (curso.dev). Versões e comandos estã
 ## Este arquivo
 
 Atualize quando uma decisão de longo prazo for tomada (banco de dados, estratégia de testes, autenticação). Não repita aqui o que já está no código ou no histórico do git.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
