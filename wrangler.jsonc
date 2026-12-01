@@ -1,7 +1,7 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
+  "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "clone-tabnews-ia",
-  "compatibility_date": "2026-11-01",
+  "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./out",
     "not_found_handling": "single-page-application"
